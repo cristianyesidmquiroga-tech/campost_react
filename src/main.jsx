@@ -6,7 +6,7 @@ import { AuthProvider } from './context/AuthContext'
 import { ToastProvider } from './context/ToastContext'
 import './index.css'
 
-if (import.meta.env.VITE_FAKE === '1') {
+if (import.meta.env.MODE === 'fake') {
   const { createFakeBackend } = await import('./dev/fakeApi')
   window.fetch = createFakeBackend().fetch
 }
