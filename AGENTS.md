@@ -36,7 +36,7 @@ Cliente web en React + Vite de AgroGestión, con el mismo diseño que la app Flu
 - `src/services/`: una llamada al API por recurso; `http.js` maneja token, errores y sesión vencida.
 - `src/context/`: sesión, finca activa y avisos. `src/hooks/`: carga asíncrona, confirmaciones y medios.
 - `src/lib/`: permisos por perfil, formato de cifras, etiquetas y municipios del DANE.
-- `src/dev/fakeApi.js`: API simulada que usan las pruebas y el modo `fake` (`.env.fake`).
+- `src/dev/fakeApi.js`: API simulada que usan las pruebas y el modo `fake` (`vite --mode fake`).
 - `tests/`: `modulos/`, `roles/`, `vistas/` y `support/` (arnés y lista de pantallas).
 - `tool/capturar.mjs`: abre cada pantalla en cuatro anchos, guarda capturas y falla si algo se desborda.
-- `Dockerfile`, `docker-compose.yml`, `nginx.conf` y `seguridad.conf`: imagen con nginx para Coolify, rutas de React y cabeceras de seguridad.
+- `Dockerfile`, `docker-compose.yml` y `docker/` (`nginx.conf`, `seguridad.conf`): imagen con nginx para Coolify, rutas de React y cabeceras de seguridad.
