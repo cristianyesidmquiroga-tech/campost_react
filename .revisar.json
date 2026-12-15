@@ -1,0 +1,11 @@
+{
+  "ignorar": {
+    "raiz": [
+      { "ruta": "index.html", "motivo": "Vite toma index.html de la raíz del proyecto como entrada del build" },
+      { "ruta": ".env.example", "motivo": "Vite lee los .env desde la raíz; la plantilla va junto al .env que se copia" },
+      { "ruta": "Dockerfile", "motivo": "Coolify construye desde el Dockerfile de la raíz; moverlo exige cambiar la ruta en Coolify primero" },
+      { "ruta": ".dockerignore", "motivo": "va junto al Dockerfile y al contexto de build de la raíz que usa Coolify" },
+      { "ruta": "docker-compose.yml", "motivo": "Coolify despliega este compose desde la raíz; moverlo exige cambiar la ruta en Coolify primero" }
+    ]
+  }
+}
